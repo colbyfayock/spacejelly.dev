@@ -31,11 +31,8 @@ The goal of this project is to take WordPress as a headless CMS and use Next.js 
 
 The hope is to build out as many features as we can to support what's typically expected from an out of the box theme on WordPress. Currently, those features include:
 * Top-level Page (https://next-wordpress-starter.netlify.app/docs/)
-* Post (https://next-wordpress-starter.netlify.app/posts/voluptas-in-nemo-eaque-tempora-sit-quisquam/)
 * All Posts (https://next-wordpress-starter.netlify.app/posts/)
-* Author (https://next-wordpress-starter.netlify.app/authors/colby/)
 * Search (Global navigation and https://next-wordpress-starter.netlify.app/search/?q=sit)
-* Category (https://next-wordpress-starter.netlify.app/categories/lorem/)
 * RSS (https://next-wordpress-starter.netlify.app/feed.xml)
 * Sitemap (https://next-wordpress-starter.netlify.app/sitemap.xml)
 
